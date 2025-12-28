@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>AutoUpdate</key>
+			<false/>
+			<key>DefaultSignInTeam</key>
+			<string></string>
+			<key>PayloadDisplayName</key>
+			<string>Slack</string>
+			<key>PayloadIdentifier</key>
+			<string>com.tinyspeck.slackmacgap.81D78B36-C419-46BF-A96E-C3345BBD2B2F</string>
+			<key>PayloadType</key>
+			<string>com.tinyspeck.slackmacgap</string>
+			<key>PayloadUUID</key>
+			<string>81D78B36-C419-46BF-A96E-C3345BBD2B2F</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>Slack Auto Update Configuration</string>
+	<key>PayloadIdentifier</key>
+	<string>JH0WM0XJ3K.5C8B42D1-D907-4B3D-942F-61A58A195437</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>5C8B42D1-D907-4B3D-942F-61A58A195437</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
